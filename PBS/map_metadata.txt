@@ -424,3 +424,8 @@ Name = Tiall Region
 MapPosition = 1,13,16
 Outdoor = true
 BattleBack = city
+#-------------------------------
+[076]   # Test Map
+Name = Test Map
+Outdoor = true
+BattleBack = field
