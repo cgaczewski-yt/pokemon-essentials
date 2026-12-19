@@ -429,3 +429,15 @@ BattleBack = city
 Name = Test Map
 Outdoor = true
 BattleBack = field
+#-------------------------------
+[077]   # Gate Floor
+Name = Gate
+Dungeon = true
+BattleBack = forest
+Environment = Forest
+#-------------------------------
+[078]   # Gate Cave Floor
+Name = Gate
+Dungeon = true
+BattleBack = cave1
+Environment = Cave
