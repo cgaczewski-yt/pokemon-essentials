@@ -442,8 +442,8 @@ Dungeon = true
 BattleBack = cave1
 Environment = Cave
 #-------------------------------
-[079]   # Harrow Bay Outskirts
-Name = Harrow Bay Outskirts
+[079]   # Harrow Bay Rail Yard
+Name = Harrow Bay Rail Yard
 Outdoor = true
 ShowArea = true
 BattleBack = forest
@@ -475,3 +475,8 @@ Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
+#-------------------------------
+[087]   # Prologue Gate Floor
+Name = Gate
+BattleBack = forest
+Environment = Forest
