@@ -441,3 +441,21 @@ Name = Gate
 Dungeon = true
 BattleBack = cave1
 Environment = Cave
+#-------------------------------
+[079]   # Harrow Bay Outskirts
+Name = Harrow Bay Outskirts
+Outdoor = true
+ShowArea = true
+BattleBack = forest
+Environment = Forest
+#-------------------------------
+[080]   # Prologue Gate
+Name = Gate
+BattleBack = cave1
+Environment = Cave
+#-------------------------------
+[081]   # Association Office
+Name = Association Office
+#-------------------------------
+[082]   # Lost's House
+Name = Lost's House
