@@ -1006,7 +1006,7 @@ Pocket = Medicine
 Price = 50000
 FieldUse = Direct
 Flags = Fling_30
-Description = Ash that can be used to revive all party Pokémon that have fainted. It also fully restores the Pokémon's max HP.
+Description = A legendary ash that treats every Critical monster in the party, restoring 25% of their HP.
 #-------------------------------
 [AWAKENING]
 Name = Awakening
@@ -1158,7 +1158,7 @@ Price = 2000
 FieldUse = OnPokemon
 BattleUse = OnPokemon
 Flags = Fling_30
-Description = A medicine that can be used to revive a Pokémon that has fainted. It also restores half the Pokémon's max HP.
+Description = A medicine that pulls a monster back from Death's Door, restoring 5% of its HP. It also treats a Critical monster.
 #-------------------------------
 [MAXREVIVE]
 Name = Max Revive
@@ -1169,7 +1169,7 @@ BPPrice = 20
 FieldUse = OnPokemon
 BattleUse = OnPokemon
 Flags = Fling_30
-Description = A medicine that can be used to revive a Pokémon that has fainted. It also fully restores the Pokémon's max HP.
+Description = A medicine that pulls a monster back from Death's Door, restoring 25% of its HP. It also treats a Critical monster.
 #-------------------------------
 [BERRYJUICE]
 Name = Berry Juice
@@ -1284,7 +1284,7 @@ Price = 2800
 FieldUse = OnPokemon
 BattleUse = OnPokemon
 Flags = Fling_30
-Description = A very bitter medicinal herb. It can be used to revive a fainted Pokémon. It also fully restores its max HP.
+Description = A very bitter herb that pulls a monster back from Death's Door, restoring 25% of its HP. It also treats a Critical monster.
 #-------------------------------
 [MAXHONEY]
 Name = Max Honey
@@ -1296,7 +1296,7 @@ Price = 8000
 FieldUse = OnPokemon
 BattleUse = OnPokemon
 Flags = Fling_30
-Description = Honey that can be used to revive a Pokémon that has fainted. It also fully restores the Pokémon's max HP.
+Description = Honey that pulls a monster back from Death's Door, restoring 25% of its HP. It also treats a Critical monster.
 #-------------------------------
 [ETHER]
 Name = Ether
