@@ -459,3 +459,19 @@ Name = Association Office
 #-------------------------------
 [082]   # Lost's House
 Name = Lost's House
+#-------------------------------
+[083]   # Mina's Clinic
+Name = Mina's Clinic
+#-------------------------------
+[084]   # Theo's Workshop
+Name = Theo's Workshop
+#-------------------------------
+[085]   # Wren's Shop
+Name = Wren's Shop
+#-------------------------------
+[086]   # Harrow Bay
+Name = Harrow Bay
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
