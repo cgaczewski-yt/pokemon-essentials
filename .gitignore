@@ -32,3 +32,6 @@ Thumbs.db
 # Temp files
 
 ~*
+
+# Gatebound PBS data lives in the main repo (src/pbs), installed by make install
+PBS/*_Gatebound.txt
