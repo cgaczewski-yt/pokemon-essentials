@@ -487,3 +487,82 @@ BattleBack = city
 Name = Gate
 BattleBack = forest
 Environment = Forest
+#-------------------------------
+[088]   # Lumen Harbor
+Name = Lumen Harbor
+MapPosition = 0,2,7
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[089]   # Lakelands Route 1
+Name = Route 1
+MapPosition = 0,5,7
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[090]   # Thunderfall
+Name = Thunderfall
+MapPosition = 0,9,5
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = field
+#-------------------------------
+[091]   # Lakelands Route 2
+Name = Route 2
+MapPosition = 0,9,7
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[092]   # Lockridge
+Name = Lockridge
+MapPosition = 0,3,11
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = field
+#-------------------------------
+[093]   # Lakelands Route 3
+Name = Route 3
+MapPosition = 0,2,9
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[094]   # Millbrook
+Name = Millbrook
+MapPosition = 0,7,11
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = field
+#-------------------------------
+[095]   # Lakelands Route 4
+Name = Route 4
+MapPosition = 0,5,11
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[096]   # River Gorge
+Name = River Gorge
+MapPosition = 0,10,11
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[097]   # Lakelands Healer
+Name = Lakelands Healer
+BattleBack = indoor1
+#-------------------------------
+[098]   # Lakelands Shop
+Name = Lakelands Shop
+BattleBack = indoor1
+#-------------------------------
+[099]   # Association Branch
+Name = Association Branch
+BattleBack = indoor1
