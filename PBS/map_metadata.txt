@@ -566,3 +566,10 @@ BattleBack = indoor1
 [099]   # Association Branch
 Name = Association Branch
 BattleBack = indoor1
+#-------------------------------
+[100]   # Harrow Bay Docks
+Name = Harrow Bay
+MapPosition = 0,6,7
+Outdoor = true
+ShowArea = true
+BattleBack = city
