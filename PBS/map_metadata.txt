@@ -444,6 +444,7 @@ Environment = Cave
 #-------------------------------
 [079]   # Harrow Bay Rail Yard
 Name = Harrow Bay Rail Yard
+MapPosition = 0,6,7
 Outdoor = true
 ShowArea = true
 BattleBack = forest
@@ -456,21 +457,27 @@ Environment = Cave
 #-------------------------------
 [081]   # Association Office
 Name = Association Office
+MapPosition = 0,6,7
 #-------------------------------
 [082]   # Lost's House
 Name = Lost's House
+MapPosition = 0,6,7
 #-------------------------------
 [083]   # Mina's Clinic
 Name = Mina's Clinic
+MapPosition = 0,6,7
 #-------------------------------
 [084]   # Theo's Workshop
 Name = Theo's Workshop
+MapPosition = 0,6,7
 #-------------------------------
 [085]   # Wren's Shop
 Name = Wren's Shop
+MapPosition = 0,6,7
 #-------------------------------
 [086]   # Harrow Bay
 Name = Harrow Bay
+MapPosition = 0,6,7
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
