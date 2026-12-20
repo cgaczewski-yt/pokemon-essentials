@@ -573,3 +573,100 @@ MapPosition = 0,6,7
 Outdoor = true
 ShowArea = true
 BattleBack = city
+#-------------------------------
+[101]   # High Range Route 6
+Name = Route 6
+MapPosition = 0,12,11
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[102]   # Foothold
+Name = Foothold
+MapPosition = 0,13,11
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = field
+#-------------------------------
+[103]   # High Range Route 7
+Name = Route 7
+MapPosition = 0,16,11
+Outdoor = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[104]   # Summit City
+Name = Summit City
+MapPosition = 0,17,9
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[105]   # High Range Route 10
+Name = Route 10
+MapPosition = 0,17,7
+Outdoor = true
+ShowArea = true
+BattleBack = snow
+#-------------------------------
+[106]   # Cinder Junction
+Name = Cinder Junction
+MapPosition = 0,16,4
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = snow
+#-------------------------------
+[107]   # High Range Route 9
+Name = Route 9
+MapPosition = 0,16,3
+Outdoor = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[108]   # Glimmerpeak
+Name = Glimmerpeak
+MapPosition = 0,18,2
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = forest
+#-------------------------------
+[109]   # High Range Route 11
+Name = Route 11
+MapPosition = 0,23,7
+Outdoor = true
+ShowArea = true
+BattleBack = rocky
+#-------------------------------
+[110]   # Copperhole
+Name = Copperhole
+MapPosition = 0,27,8
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = rocky
+#-------------------------------
+[111]   # High Range Route 12
+Name = Route 12
+MapPosition = 0,26,5
+Outdoor = true
+ShowArea = true
+BattleBack = snow
+#-------------------------------
+[112]   # Old Lode
+Name = Old Lode
+MapPosition = 0,27,3
+Outdoor = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = rocky
+#-------------------------------
+[113]   # Red Rocks
+Name = Red Rocks
+MapPosition = 0,22,11
+Outdoor = true
+ShowArea = true
+BattleBack = rocky
