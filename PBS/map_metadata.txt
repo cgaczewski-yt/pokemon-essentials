@@ -670,3 +670,7 @@ MapPosition = 0,22,11
 Outdoor = true
 ShowArea = true
 BattleBack = rocky
+#-------------------------------
+[114]   # Strays Clinic
+Name = Strays Clinic
+BattleBack = indoor1
